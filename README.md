@@ -16,7 +16,7 @@
 
 ## 项目结构
 
-```text
+```bash
 sales_forecast/
 ├── README.md
 ├── Makefile
@@ -43,10 +43,8 @@ sales_forecast/
 │   └── api/
 │       └── app.py
 ├── tests/
-│   └── test_feature_engineering.py
-└── .github/
-    └── workflows/
-        └── ci.yml
+    └── test_feature_engineering.py
+
 ```
 
 ## 技术栈
