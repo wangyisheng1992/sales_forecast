@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+joblib
+lightgbm
+pydantic-settings
+pytest
+python-dotenv
+
